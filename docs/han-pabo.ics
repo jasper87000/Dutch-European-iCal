@@ -209,7 +209,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-12-2627@claude
 DTSTAMP:20261203T163000Z
-SUMMARY:Pabo: lesbezoek schoolopleider Hans Scholing
+SUMMARY:Pabo: lesbezoek Hans Scholing (kunstles 1)
 DESCRIPTION:Stage De Leeuwenkuil. Lesvoorbereiding af en geprint meenemen.
 DTSTART;TZID=Europe/Amsterdam:20261210T080000
 DTEND;TZID=Europe/Amsterdam:20261210T170000
@@ -258,6 +258,19 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: tussenbeoordeling stage met Hans Scholing
 TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-15-2627@claude
+DTSTAMP:20261203T163000Z
+SUMMARY:Pabo: kunstles 2 en 3 geven (stage)
+DESCRIPTION:De andere twee kunstlessen (123ZING en/of Creëer en leer). Lesvoorbereidingen af uiterlijk di 15 dec.
+DTSTART;TZID=Europe/Amsterdam:20261217T080000
+DTEND;TZID=Europe/Amsterdam:20261217T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: kunstlessen 17 dec
+TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 END:VCALENDAR

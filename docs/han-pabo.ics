@@ -6,19 +6,6 @@ X-WR-CALNAME:HAN Pabo
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:hanpabo-0-2627@claude
-DTSTAMP:20261203T120000Z
-SUMMARY:Pabo: stage-eJournal invullen met Claude
-DESCRIPTION:Laptop aan, Claude-app open. Samen kijken wat er in eJournal staat en wat nog mist. Opslaan/indienen doe je zelf.
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pabo: stage-eJournal invullen met Claude
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:hanpabo-1-2627@claude
 DTSTAMP:20261203T120000Z
 SUMMARY:Pabo: inschrijven cursussen periode 3 open (t/m 15 jan)

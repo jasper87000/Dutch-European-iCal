@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:hanpabo-2-2627@claude
 DTSTAMP:20261203T120000Z
 SUMMARY:Pabo: toetsperiode 2
-DESCRIPTION:11 t/m 22 jan 2027. Kennistoetsen Didactiek 1 en Pedagogiek 1 (ma 11 of wo 13 jan) – check Osiris › Mijn inschrijvingen voor datum, tijd en locatie.
+DESCRIPTION:11 t/m 22 jan 2027. Jouw toetsdag is wo 13 jan: Kennistoets Didactiek 1 12:15\, Kennistoets Pedagogiek 1 14:30\, casustoets rekenen 16:15 (rooster PBN-D1A).
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 BEGIN:VALARM
@@ -35,9 +35,10 @@ BEGIN:VEVENT
 UID:hanpabo-3-2627@claude
 DTSTAMP:20261203T120000Z
 SUMMARY:Pabo: casustoets rekenen (Ans, eigen laptop)
-DESCRIPTION:Rekenen 1, 90 min. Tijd en locatie: Osiris › Mijn inschrijvingen. Laptop opladen + laptopcheck.
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+DESCRIPTION:Rekenen 1\, 90 min\, K35 E4.26/E4.23 (rooster PBN-D1A). Laptop opladen + laptopcheck.
+LOCATION:HAN Kapittelweg 35\, Nijmegen
+DTSTART;TZID=Europe/Amsterdam:20270113T161500
+DTEND;TZID=Europe/Amsterdam:20270113T174500
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: casustoets rekenen (Ans, eigen laptop)
@@ -179,7 +180,7 @@ BEGIN:VEVENT
 UID:hanpabo-11-2627@claude
 DTSTAMP:20261203T160000Z
 SUMMARY:Pabo: inschrijven toetsen uiterlijk (BEREKEND, niet bevestigd)
-DESCRIPTION:Osiris › Inschrijven › Toets. Inschrijven kan tot 10 werkdagen voor de toets (OER §8.5.1); veilige datum als de kerstvakantie niet meetelt. Kennistoetsen wo 13 jan, Lesvoorbereiding + Kind in Beeld gelegenheid 1. Handschrift doe je pas in periode 3.
+DESCRIPTION:Osiris › Inschrijven › Toets. Inschrijven kan tot 10 werkdagen voor de toets (OER §8.5.1); veilige datum als de kerstvakantie niet meetelt. Kennistoetsen wo 13 jan, Lesvoorbereiding + Kind in Beeld gelegenheid 1. Handschrift: jouw plan is periode 3 (herkansen P4)\, maar dat is NIET bevestigd (rooster noemt wo 20 jan).
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 BEGIN:VALARM
@@ -277,7 +278,7 @@ BEGIN:VEVENT
 UID:hanpabo-les7-2627@claude
 DTSTAMP:20261203T170000Z
 SUMMARY:Pabo: stageles 7 geven
-DESCRIPTION:Leergebied nog navragen bij Marjolijn. Lesvoorbereiding af vooraf (blok zo 10 jan).
+DESCRIPTION:Leergebied nog navragen bij Marjolijn. Lesvoorbereiding af vooraf (blok di 29 dec).
 DTSTART;TZID=Europe/Amsterdam:20270114T080000
 DTEND;TZID=Europe/Amsterdam:20270114T170000
 BEGIN:VALARM
@@ -297,6 +298,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: stageles 8 geven (laatste stagedag voor beoordeling)
 TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-16-2627@claude
+DTSTAMP:20261203T230000Z
+SUMMARY:Pabo: Kennistoets Didactiek 1
+DESCRIPTION:60 meerkeuzevragen: Wijze lessen (inzichten + bouwsteen 1-6) en colleges periode 1. K35 E2.26 (rooster PBN-D1A). Zelf inschrijven in Osiris!
+LOCATION:HAN Kapittelweg 35\, Nijmegen
+DTSTART;TZID=Europe/Amsterdam:20270113T121500
+DTEND;TZID=Europe/Amsterdam:20270113T131500
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: Kennistoets Didactiek 1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-17-2627@claude
+DTSTAMP:20261203T230000Z
+SUMMARY:Pabo: Kennistoets Pedagogiek 1
+DESCRIPTION:60 meerkeuzevragen: Van Beemen 8e druk (zonder §3.2\, §3.3\, h5\, 6\, 17\, 18). 42 goed = voldoende. Lokaal: zie Osiris/rooster. Zelf inschrijven in Osiris!
+LOCATION:HAN Kapittelweg 35\, Nijmegen
+DTSTART;TZID=Europe/Amsterdam:20270113T143000
+DTEND;TZID=Europe/Amsterdam:20270113T153000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: Kennistoets Pedagogiek 1
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -206,4 +206,58 @@ DESCRIPTION:Pabo: laatste dag toetsinschrijving
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-12-2627@claude
+DTSTAMP:20261203T163000Z
+SUMMARY:Pabo: lesbezoek schoolopleider Hans Scholing
+DESCRIPTION:Stage De Leeuwenkuil. Lesvoorbereiding af en geprint meenemen.
+DTSTART;TZID=Europe/Amsterdam:20261210T080000
+DTEND;TZID=Europe/Amsterdam:20261210T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: lesbezoek schoolopleider Hans Scholing
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: lesbezoek schoolopleider Hans Scholing
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-13-2627@claude
+DTSTAMP:20261203T163000Z
+SUMMARY:Pabo: stageplan t/m stap 4 zichtbaar voor Hans (veilig)
+DESCRIPTION:Minimaal 3 werkdagen voor het beoordelingsgesprek van 28 jan zichtbaar. Berekend uiterste datum ma 25 jan; veilig vr 22 jan.
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: stageplan t/m stap 4 zichtbaar voor Hans (veilig)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: stageplan t/m stap 4 zichtbaar voor Hans (veilig)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-14-2627@claude
+DTSTAMP:20261203T163000Z
+SUMMARY:Pabo: tussenbeoordeling stage met Hans Scholing
+DESCRIPTION:Gesprek 30 min op basis van schriftelijke presentatie. eJournal compleet: 8 lesvoorbereidingen (3 leergebieden), kijkwijzers 1 en 2, stageplan t/m stap 4.
+DTSTART;TZID=Europe/Amsterdam:20270128T080000
+DTEND;TZID=Europe/Amsterdam:20270128T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: tussenbeoordeling stage met Hans Scholing
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: tussenbeoordeling stage met Hans Scholing
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -1,11 +1,11 @@
 {
- "run_utc": "2026-12-03T16:28:13Z",
+ "run_utc": "2026-12-03T16:41:39Z",
  "sources": {
   "uefa": "ok: 60 matches, 0 changed/added",
-  "espn": "error: TimeoutError: The read operation timed out"
+  "espn": "ok: 44 matches, 0 changed/added"
  },
  "tv": "ok: 8 channels",
  "standings": "ok: 6 Dutch clubs",
  "matches_in_feed": 60,
- "live_sources_ok": 1
+ "live_sources_ok": 2
 }

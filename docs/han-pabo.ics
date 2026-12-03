@@ -260,4 +260,43 @@ DESCRIPTION:Pabo: kunstlessen 17 dec
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-les6-2627@claude
+DTSTAMP:20261203T170000Z
+SUMMARY:Pabo: stageles 6 geven
+DESCRIPTION:Leergebied nog navragen bij Marjolijn. Lesvoorbereiding af vooraf (blok di 5 jan).
+DTSTART;TZID=Europe/Amsterdam:20270107T080000
+DTEND;TZID=Europe/Amsterdam:20270107T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: stageles 6 geven
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-les7-2627@claude
+DTSTAMP:20261203T170000Z
+SUMMARY:Pabo: stageles 7 geven
+DESCRIPTION:Leergebied nog navragen bij Marjolijn. Lesvoorbereiding af vooraf (blok zo 10 jan).
+DTSTART;TZID=Europe/Amsterdam:20270114T080000
+DTEND;TZID=Europe/Amsterdam:20270114T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: stageles 7 geven
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-les8-2627@claude
+DTSTAMP:20261203T170000Z
+SUMMARY:Pabo: stageles 8 geven (laatste stagedag voor beoordeling)
+DESCRIPTION:Laatste stagedag voor de beoordeling van 28 jan, geen reserve. Lesvoorbereiding af vooraf (blok di 19 jan).
+DTSTART;TZID=Europe/Amsterdam:20270121T080000
+DTEND;TZID=Europe/Amsterdam:20270121T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: stageles 8 geven (laatste stagedag voor beoordeling)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

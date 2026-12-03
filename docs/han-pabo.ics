@@ -192,7 +192,7 @@ BEGIN:VEVENT
 UID:hanpabo-11-2627@claude
 DTSTAMP:20261203T160000Z
 SUMMARY:Pabo: inschrijven toetsen uiterlijk (BEREKEND, niet bevestigd)
-DESCRIPTION:Osiris › Inschrijven › Toets. Inschrijven kan tot 10 werkdagen voor de toets (OER §8.5.1); veilige datum als de kerstvakantie niet meetelt. Kennistoetsen wo 13 jan, Lesvoorbereiding + Kind in Beeld gelegenheid 1. Handschrift (20 jan) uiterlijk 18 dec.
+DESCRIPTION:Osiris › Inschrijven › Toets. Inschrijven kan tot 10 werkdagen voor de toets (OER §8.5.1); veilige datum als de kerstvakantie niet meetelt. Kennistoetsen wo 13 jan, Lesvoorbereiding + Kind in Beeld gelegenheid 1. Handschrift doe je pas in periode 3.
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 BEGIN:VALARM

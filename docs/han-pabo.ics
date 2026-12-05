@@ -71,8 +71,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-5-2627@claude
 DTSTAMP:20261203T120000Z
-SUMMARY:Pabo: DEADLINE HANdin 23:59 – lesvoorbereiding Didactiek + Kind in Beeld
-DESCRIPTION:Lesvoorbereiding en verantwoording (Didactiek 1) en Kind in Beeld (videolink + verklaring mentor). Max 5 taalfouten!
+SUMMARY:Pabo: DEADLINE 23:59 – HANdin lesvoorbereiding Didactiek + Kind in Beeld\, eJournal Kunst compleet
+DESCRIPTION:Lesvoorbereiding en verantwoording (Didactiek 1) en Kind in Beeld (videolink + verklaring mentor) in HANdin. Portfolio Kunstzinnige activiteiten compleet in eJournal (Brightspace-aankondiging 2 dec). Max 5 taalfouten!
 DTSTART;TZID=Europe/Amsterdam:20270117T230000
 DTEND;TZID=Europe/Amsterdam:20270117T235900
 BEGIN:VALARM
@@ -178,11 +178,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-11-2627@claude
-DTSTAMP:20261203T160000Z
-SUMMARY:Pabo: inschrijven toetsen uiterlijk (BEREKEND, niet bevestigd)
-DESCRIPTION:Osiris › Inschrijven › Toets. Inschrijven kan tot 10 werkdagen voor de toets (OER §8.5.1); veilige datum als de kerstvakantie niet meetelt. Kennistoetsen wo 13 jan, Lesvoorbereiding + Kind in Beeld gelegenheid 1. Handschrift: jouw plan is periode 3 (herkansen P4)\, maar dat is NIET bevestigd (rooster noemt wo 20 jan).
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261205T130000Z
+SUMMARY:Pabo: inschrijven toetsen 13 jan uiterlijk 23:59 (berekend)
+DESCRIPTION:Osiris › Inschrijven › Toets. Toetsdata-pdf (Insite\, gelezen 5 dec): tot 10 werkdagen voor de toets\, vakantie- en feestdagen tellen niet\, 10 volle werkdagen tussen inschrijving en toets. Toetsen wo 13 jan → uiterlijk di 15 dec 23:59 (kies je ma 11 jan: vr 11 dec). Kennistoetsen Didactiek + Pedagogiek\, Lesvoorbereiding + Kind in Beeld. Handschrift in periode 3: NIET bevestigd (OER: herkansing P2\, rooster wo 20 jan).
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: laatste dag toetsinschrijving
@@ -252,7 +252,7 @@ BEGIN:VEVENT
 UID:hanpabo-15-2627@claude
 DTSTAMP:20261203T163000Z
 SUMMARY:Pabo: kunstles 2 en 3 geven (stage)
-DESCRIPTION:De andere twee kunstlessen (123ZING en/of Creëer en leer). Lesvoorbereidingen af uiterlijk di 15 dec.
+DESCRIPTION:De andere twee kunstlessen. Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas. Lesvoorbereidingen af uiterlijk di 15 dec.
 DTSTART;TZID=Europe/Amsterdam:20261217T080000
 DTEND;TZID=Europe/Amsterdam:20261217T170000
 BEGIN:VALARM

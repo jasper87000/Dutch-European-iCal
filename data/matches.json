@@ -104,6 +104,7 @@
    "matchday": "Matchday 7",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2049667",
    "venue": "Ali Sami Yen Spor Kompleksi, Istanbul"
   },
@@ -291,6 +292,10 @@
    "kickoff_utc": "2026-12-08T17:45:00Z",
    "matchday": "Matchday 6",
    "round": "League Phase",
+   "score": [
+    3,
+    2
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2049651",
@@ -305,6 +310,7 @@
    "matchday": "Matchday 7",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2049677",
    "venue": "Viking Stadion, Stavanger"
   },
@@ -673,6 +679,7 @@
    "matchday": "Matchday 7",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 1 / Ziggo Sport 2 / Ziggo Sport Free",
    "uefa_id": "2050166",
    "venue": "AZ Stadion, Alkmaar"
   },
@@ -840,6 +847,7 @@
    "matchday": "Matchday 7",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2050179",
    "venue": "Goffertstadion, Nijmegen"
   },

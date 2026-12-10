@@ -326,6 +326,10 @@
    "kickoff_utc": "2026-12-10T20:00:00Z",
    "matchday": "Matchday 5",
    "round": "League Phase",
+   "score": [
+    1,
+    0
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 2 / Ziggo Sport 3 / Ziggo Sport Free",
    "uefa_id": "2050394",
@@ -635,6 +639,10 @@
    "kickoff_utc": "2026-12-10T20:00:00Z",
    "matchday": "Matchday 5",
    "round": "League Phase",
+   "score": [
+    2,
+    0
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2050387",
@@ -728,6 +736,10 @@
    "kickoff_utc": "2026-12-10T17:45:00Z",
    "matchday": "Matchday 6",
    "round": "League Phase",
+   "score": [
+    1,
+    0
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 2 / Ziggo Sport Free",
    "uefa_id": "2050151",
@@ -758,6 +770,10 @@
    "kickoff_utc": "2026-12-10T17:45:00Z",
    "matchday": "Matchday 6",
    "round": "League Phase",
+   "score": [
+    2,
+    3
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 3 / Ziggo Sport Free",
    "uefa_id": "2050164",

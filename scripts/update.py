@@ -376,6 +376,16 @@ def round_text(m):
     return ", ".join(p for p in parts if p)
 
 
+# Clubs whose matches are already in the user's own agenda: leave them out
+# (unless the opponent is another Dutch club).
+SKIP_CLUBS = {"NEC"}
+
+
+def wanted(m):
+    clubs = {dutch(m["home"]), dutch(m["away"])} - {None}
+    return not clubs or not clubs <= SKIP_CLUBS
+
+
 def build_ics(store, now, table=None):
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//nl-europa-ical//NL", "CALSCALE:GREGORIAN",
          "METHOD:PUBLISH", "X-WR-CALNAME:Nederlandse clubs in Europa",
@@ -473,8 +483,9 @@ def main():
     except Exception as e:
         status["standings"] = f"error (using last known): {type(e).__name__}: {e}"[:300]
 
-    text = build_ics(store, now, table)
-    validate(text, len(store))
+    shown = {k: m for k, m in store.items() if wanted(m)}
+    text = build_ics(shown, now, table)
+    validate(text, len(shown))
     assert len(store) >= before, "matches would be lost"
 
     DATA.write_text(json.dumps({"matches": store}, indent=1, ensure_ascii=False, sort_keys=True) + "\n",

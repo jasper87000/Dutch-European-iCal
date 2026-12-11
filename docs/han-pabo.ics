@@ -196,11 +196,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-12-2627@claude
-DTSTAMP:20261203T163000Z
-SUMMARY:Pabo: lesbezoek Hans Scholing (kunstles 1)
-DESCRIPTION:Stage De Leeuwenkuil. Lesvoorbereiding af en geprint meenemen.
-DTSTART;TZID=Europe/Amsterdam:20261210T080000
-DTEND;TZID=Europe/Amsterdam:20261210T170000
+DTSTAMP:20261211T000500Z
+SEQUENCE:1
+SUMMARY:Pabo: lesbezoek Hans Scholing (les 7)
+DESCRIPTION:Stage De Leeuwenkuil. Vervangt lesbezoek van 10 dec (overmacht). Om 09:30 les 7 geven\, lesvoorbereiding geprint meenemen.
+DTSTART;TZID=Europe/Amsterdam:20270114T093000
+DTEND;TZID=Europe/Amsterdam:20270114T100000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: lesbezoek schoolopleider Hans Scholing
@@ -232,11 +233,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-14-2627@claude
-DTSTAMP:20261203T163000Z
+DTSTAMP:20261211T000500Z
+SEQUENCE:1
 SUMMARY:Pabo: tussenbeoordeling stage met Hans Scholing
-DESCRIPTION:Gesprek 30 min op basis van schriftelijke presentatie. eJournal compleet: 8 lesvoorbereidingen (3 leergebieden), kijkwijzers 1 en 2, stageplan t/m stap 4.
-DTSTART;TZID=Europe/Amsterdam:20270128T080000
-DTEND;TZID=Europe/Amsterdam:20270128T170000
+DESCRIPTION:09:30-10:00. Gesprek 30 min op basis van schriftelijke presentatie. eJournal compleet: 8 lesvoorbereidingen (3 leergebieden), kijkwijzers 1 en 2, stageplan t/m stap 4.
+DTSTART;TZID=Europe/Amsterdam:20270128T093000
+DTEND;TZID=Europe/Amsterdam:20270128T100000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: tussenbeoordeling stage met Hans Scholing

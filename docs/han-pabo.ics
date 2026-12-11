@@ -251,15 +251,44 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:hanpabo-kunst1-2627@claude
+DTSTAMP:20261211T103000Z
+SEQUENCE:2
+SUMMARY:Pabo: kunstles 1 geven (stageles 3\, extra stagedag)
+DESCRIPTION:Extra stagedag (akkoord Marjolijn). Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas.
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: kunstles 1 geven (stageles 3\, extra stagedag)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:hanpabo-15-2627@claude
-DTSTAMP:20261203T163000Z
-SUMMARY:Pabo: kunstles 2 en 3 geven (stage)
-DESCRIPTION:De andere twee kunstlessen. Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas. Lesvoorbereidingen af uiterlijk di 15 dec.
+DTSTAMP:20261211T103000Z
+SEQUENCE:2
+SUMMARY:Pabo: kunstles 2 geven (stageles 4)
+DESCRIPTION:Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas.
 DTSTART;TZID=Europe/Amsterdam:20261217T080000
 DTEND;TZID=Europe/Amsterdam:20261217T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Pabo: kunstlessen 17 dec
+DESCRIPTION:Pabo: kunstles 2 geven (stageles 4)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hanpabo-kunst3-2627@claude
+DTSTAMP:20261211T103000Z
+SEQUENCE:2
+SUMMARY:Pabo: kunstles 3 geven (stageles 5\, extra stagedag)
+DESCRIPTION:Extra stagedag (akkoord Marjolijn). Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas.
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pabo: kunstles 3 geven (stageles 5\, extra stagedag)
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT

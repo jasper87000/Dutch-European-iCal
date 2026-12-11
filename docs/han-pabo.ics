@@ -252,12 +252,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-kunst1-2627@claude
-DTSTAMP:20261211T103000Z
-SEQUENCE:2
+DTSTAMP:20261211T102500Z
+SEQUENCE:3
 SUMMARY:Pabo: kunstles 1 geven (stageles 3\, extra stagedag)
 DESCRIPTION:Extra stagedag (akkoord Marjolijn). Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas.
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;TZID=Europe/Amsterdam:20261216T080000
+DTEND;TZID=Europe/Amsterdam:20261216T120000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: kunstles 1 geven (stageles 3\, extra stagedag)
@@ -266,8 +266,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-15-2627@claude
-DTSTAMP:20261211T103000Z
-SEQUENCE:2
+DTSTAMP:20261211T102500Z
+SEQUENCE:3
 SUMMARY:Pabo: kunstles 2 geven (stageles 4)
 DESCRIPTION:Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas.
 DTSTART;TZID=Europe/Amsterdam:20261217T080000
@@ -280,12 +280,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-kunst3-2627@claude
-DTSTAMP:20261211T103000Z
-SEQUENCE:2
+DTSTAMP:20261211T102500Z
+SEQUENCE:3
 SUMMARY:Pabo: kunstles 3 geven (stageles 5\, extra stagedag)
 DESCRIPTION:Extra stagedag (akkoord Marjolijn). Eis kunstportfolio: in totaal 1 muziek-\, 1 drama- en 1 beeldende activiteit uit een methode\, op het formulier creatief procesmodel\, filmen in de klas.
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART;TZID=Europe/Amsterdam:20270106T080000
+DTEND;TZID=Europe/Amsterdam:20270106T120000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pabo: kunstles 3 geven (stageles 5\, extra stagedag)

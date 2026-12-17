@@ -377,6 +377,10 @@
    "kickoff_utc": "2026-12-17T20:00:00Z",
    "matchday": "Matchday 6",
    "round": "League Phase",
+   "score": [
+    1,
+    2
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2050401",
@@ -508,6 +512,10 @@
    "kickoff_utc": "2026-12-17T20:00:00Z",
    "matchday": "Matchday 6",
    "round": "League Phase",
+   "score": [
+    1,
+    0
+   ],
    "source": "uefa",
    "tv": "Ziggo Sport 2 / Ziggo Sport Free",
    "uefa_id": "2050409",

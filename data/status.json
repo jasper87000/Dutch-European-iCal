@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-17T22:09:24Z",
+ "run_utc": "2026-12-18T05:28:45Z",
  "sources": {
-  "uefa": "ok: 60 matches, 2 changed/added",
+  "uefa": "ok: 60 matches, 0 changed/added",
   "espn": "ok: 44 matches, 0 changed/added"
  },
  "tv": "ok: 6 channels",

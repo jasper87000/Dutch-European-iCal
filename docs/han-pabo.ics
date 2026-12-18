@@ -294,40 +294,40 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-les6-2627@claude
-DTSTAMP:20261203T170000Z
-SUMMARY:Pabo: stageles 6 geven
-DESCRIPTION:Leergebied nog navragen bij Marjolijn. Lesvoorbereiding af vooraf (blok di 5 jan).
+DTSTAMP:20261218T182500Z
+SUMMARY:Pabo: stageles 6 geven (rekenen = Didactiek-les)
+DESCRIPTION:Rekenen (geruild met les 8\, akkoord Marjolijn 18 dec). Dit is ook de les die je voor Didactiek inlevert. Lesvoorbereiding: blok zo 27 dec 11:00\, nalopen + printen di 5 jan 19:15.
 DTSTART;TZID=Europe/Amsterdam:20270107T080000
 DTEND;TZID=Europe/Amsterdam:20270107T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Pabo: stageles 6 geven
+DESCRIPTION:Pabo: stageles 6 geven (rekenen = Didactiek-les)
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-les7-2627@claude
-DTSTAMP:20261203T170000Z
-SUMMARY:Pabo: stageles 7 geven
-DESCRIPTION:Leergebied nog navragen bij Marjolijn. Lesvoorbereiding af vooraf (blok di 29 dec).
+DTSTAMP:20261218T182500Z
+SUMMARY:Pabo: stageles 7 geven (spelling\, lesbezoek Hans 09:30)
+DESCRIPTION:Spelling. Lesbezoek Hans Scholing om 09:30. Lesvoorbereiding: blok di 29 dec 19:00.
 DTSTART;TZID=Europe/Amsterdam:20270114T080000
 DTEND;TZID=Europe/Amsterdam:20270114T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Pabo: stageles 7 geven
+DESCRIPTION:Pabo: stageles 7 geven (spelling\, lesbezoek Hans 09:30)
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hanpabo-les8-2627@claude
-DTSTAMP:20261203T170000Z
-SUMMARY:Pabo: stageles 8 geven (laatste stagedag voor beoordeling)
-DESCRIPTION:Laatste stagedag voor de beoordeling van 28 jan, geen reserve. Lesvoorbereiding af vooraf (blok di 19 jan).
+DTSTAMP:20261218T182500Z
+SUMMARY:Pabo: stageles 8 geven (spelling\, laatste stagedag voor beoordeling)
+DESCRIPTION:Spelling (geruild met les 6). Laatste stagedag voor de beoordeling van 28 jan\, geen reserve. Lesvoorbereiding: blok zo 17 jan 15:00 (methodeles van Marjolijn nodig).
 DTSTART;TZID=Europe/Amsterdam:20270121T080000
 DTEND;TZID=Europe/Amsterdam:20270121T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Pabo: stageles 8 geven (laatste stagedag voor beoordeling)
+DESCRIPTION:Pabo: stageles 8 geven (spelling\, laatste stagedag voor beoordeling)
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT

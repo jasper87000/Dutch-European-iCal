@@ -92,6 +92,7 @@
    "matchday": "Matchday 8",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 2 / Ziggo Sport Free",
    "uefa_id": "2049690",
    "venue": "Stadion Feijenoord 'De Kuip', Rotterdam"
   },
@@ -218,6 +219,7 @@
    "matchday": "Matchday 8",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2049689",
    "venue": "PSV Stadion, Eindhoven"
   },
@@ -796,6 +798,7 @@
    "matchday": "Matchday 8",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 1 / Ziggo Sport Free",
    "uefa_id": "2050183",
    "venue": "Estádio do SL Benfica, Lisbon"
   },
@@ -938,6 +941,7 @@
    "matchday": "Matchday 8",
    "round": "League Phase",
    "source": "uefa",
+   "tv": "Ziggo Sport 2 / Ziggo Sport Free",
    "uefa_id": "2050195",
    "venue": "Stadion Celje, Celje"
   },
